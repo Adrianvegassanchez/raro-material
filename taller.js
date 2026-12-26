@@ -20,9 +20,9 @@ views.forEach((b,index) => b.onclick = () => {
 const details = {
   fierro:{
     note:[
-      'Ves una lavadora en la acera. Al fondo de la calle asoma un refrigerador. Tienes un solo pregón. ¿Te quedas con lo que ya tienes a la vista o esperas?',
-      'En Fierro Viejo queríamos que la decisión de anunciarte tuviera tanto peso como conducir. Por eso enfrentamos dos ofertas. Cuando pregonas, aparece un rombo dorado. Para llevarte el lote todavía hay que llegar al carril correcto antes de cruzar.',
-      'La prueba que más nos interesa llega al final del minuto. Al ver el desglose de la báscula, ¿recuerdas exactamente en qué esquina habrías hecho algo distinto? Si es así, la siguiente partida ya empezó.'
+      'De lejos, la camioneta parece una mudanza mal hecha. De cerca, es tu marcador. Cada aparato que recoges se queda a la vista, encima de los demás.',
+      'En una esquina puedes ir por otros 120 kilos o tomar el carril que te permite amarrar la carga. Con la caja vacía es fácil elegir. Con un ropero haciendo equilibrios encima de dos lavadoras, ya te lo piensas.',
+      'Al final de la ruta te enseñamos el segundo exacto en que se cayó parte de la pila. Si al leerlo piensas «ahí tenía que haber girado», ya tienes un plan para la siguiente vuelta.'
     ]
   },
   vigilia:{
@@ -48,6 +48,17 @@ function showNote(id) {
   const journal = $('[data-note="'+id+'"]');
   const title = journal.querySelector('strong').textContent;
   const meta = 'Las Tantas · '+journal.querySelector('span').textContent;
+  const play=document.createElement(id==='timbo'?'a':'span');
+  if(id==='timbo'){
+    play.href='https://timboapp.pages.dev/';
+    play.className='cta';
+    play.textContent='Jugar a TIMBO! ↗';
+    play.target='_blank';
+    play.rel='noopener';
+  } else {
+    play.className='soon';
+    play.textContent='Próximamente';
+  }
   panel.replaceChildren();
   for (const [tag,copy] of [['p',meta],['h2',title],...d.note.map(p=>['p',p])]) {
     const node = document.createElement(tag);
@@ -57,9 +68,9 @@ function showNote(id) {
     panel.append(node);
   }
   const page = card.querySelector('.sheet').cloneNode(true);
-  page.className='cta';
+  page.className='inline';
   page.textContent='Ver ficha del juego →';
-  panel.append(page);
+  panel.append(play,page);
   dialog.showModal();
   dialog.scrollTop=0;
 }

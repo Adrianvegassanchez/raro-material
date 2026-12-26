@@ -5,13 +5,17 @@ import re, struct, zlib, zipfile
 def png(data):
     out=data[:8]
     i=8
+    credits=bytearray()
     for field in (b'Author\0Raro Material', b'Copyright\0Raro Material - https://raromaterial.pages.dev/propiedad-intelectual'):
-        out+=struct.pack('>I',len(field))+b'tEXt'+field+struct.pack('>I',zlib.crc32(b'tEXt'+field))
+        credits+=struct.pack('>I',len(field))+b'tEXt'+field+struct.pack('>I',zlib.crc32(b'tEXt'+field))
     while i<len(data):
         end=i+12+int.from_bytes(data[i:i+4],'big')
         if data[i+4:i+8] not in (b'tEXt',b'iTXt',b'zTXt',b'eXIf',b'tIME'):
+            if data[i+4:i+8]==b'IEND':
+                out+=credits
             out+=data[i:end]
         i=end
+    assert out[12:16]==b'IHDR' and out[-8:-4]==b'IEND'
     return out
 
 def pdf(data):

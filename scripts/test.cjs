@@ -27,9 +27,19 @@ const origin='http://127.0.0.1:4173';
    await page.evaluate(require('axe-core').source);
    const failures=await page.evaluate(async()=> (await axe.run({runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa']})).violations.map(v=>[v.id,v.nodes.slice(0,3).map(n=>n.target)]));
    if(failures.length)errors.add(route+JSON.stringify(failures));
-   if(route==='/identidad')for(const a of await page.locator('a[download]').all()){
-    const [download]=await Promise.all([page.waitForEvent('download'),a.click()]);
-    assert.equal(await download.failure(),null);
+   assert.equal(await page.locator('a[download], a[href$=".zip"], a[href$=".pdf"]').count(),0);
+   await page.evaluate(async()=>{
+    for(const img of document.images){
+     if(!img.currentSrc && !img.src)continue;
+     img.loading='eager';
+     try{await img.decode()}catch{throw Error('Imagen ilegible '+img.currentSrc)}
+    }
+   });
+   if(route==='/identidad'){
+    const boxes=await page.locator('.samples figure').evaluateAll(nodes=>nodes.map(n=>n.offsetTop));
+    assert.equal(new Set(boxes).size,1);
+    const icon=await page.locator('.samples figure:last-child img').boundingBox();
+    assert(Math.abs(icon.width-icon.height)<1);
    }
   }
   for(const link of links){

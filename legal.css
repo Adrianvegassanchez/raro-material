@@ -1,0 +1,39 @@
+.rights{border-top:2px solid;padding:28px 0 42px;font:500 15px/1.55 Archivo,sans-serif;background:var(--paper)}
+.rights p:first-child{font-weight:750;margin-bottom:6px}
+.rights nav,.pressbox div{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}
+.rights a,.paper a,.pressbox a,.paperhead a{text-decoration:underline;text-underline-offset:.2em;color:inherit}
+.rights a,.paper nav a{padding:10px 0;font-weight:720}
+.rights a:hover,.paper a:hover{background:var(--yellow)}
+.paperhead,.pressbox{background:var(--yellow);border-bottom:2px solid}
+.paperhead .wrap{position:relative;padding:32px 0 50px}
+.paperhead img{position:absolute;width:21%;right:0;top:50%;transform:translateY(-50%);max-width:230px}
+.paperhead h1{font:400 clamp(36px,6.6vw,96px)/1.08 Alfa,Georgia,serif;width:76%;margin:55px 0 28px}
+.paperhead p,.paperhead a,.samples figcaption,.pressbox h2+p{font:var(--mono)}
+.paper{display:grid;grid-template-columns:28% minmax(0,1fr);gap:8%;padding-block:64px}
+.paper nav{display:grid;align-content:start;font-size:16px}
+.paper nav a{border-top:2px solid;text-decoration:none}
+.paper article{max-width:70ch;font-size:clamp(17px,1.5vw,21px);line-height:1.6}
+.paper section+section{margin-top:48px;padding-top:36px;border-top:2px solid}
+.paper h2,.pressbox h2{font:var(--slab);text-wrap:balance}
+.paper p,.pressbox p{margin:18px 0 0;max-width:68ch;overflow-wrap:anywhere}
+.samples{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:32px 0}
+.samples figure{margin:0}
+.samples figure div{height:240px;background:var(--yellow);display:grid;place-items:center;position:relative}
+.samples img{width:80%;max-width:210px}
+.samples figcaption{padding-top:10px}
+.samples figure:nth-child(2) div{background:black}
+.samples figure:nth-child(3) img{transform:scaleY(.5)}
+.samples figure:nth-child(4) div:after{content:"";position:absolute;background:var(--accent);height:16px;width:80%;transform:rotate(-30deg)}
+.samples figure:nth-child(5) img{filter:invert(1)}
+.samples figure:last-child div:after{content:"+ TU MARCA";position:absolute;background:black;color:var(--paper);font:var(--mono);padding:10px}
+.book .pressbox{width:100%;margin:48px auto;padding:clamp(20px,5vw,80px);border:2px solid;font:500 18px/1.55 Archivo,sans-serif;scroll-margin-top:100px}
+.pressbox div a{background:black;color:var(--yellow);padding:14px 18px;font:var(--mono);text-decoration:none;margin-top:12px}
+.pressbox div a:hover{color:var(--paper)}
+:is(.paper,.paperhead,.rights,.pressbox) a:focus-visible{outline:3px solid black;outline-offset:3px}
+@media(max-width:760px){
+.paper,.samples{grid-template-columns:1fr;gap:32px;padding-block:32px}
+.paperhead h1{width:100%;font-size:9vw}
+.paperhead img{top:12px;transform:none;width:64px}
+.paperhead .wrap{padding-bottom:28px}
+}
+@media print{.rights,.pressbox{display:none}}

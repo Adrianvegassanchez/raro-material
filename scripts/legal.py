@@ -69,6 +69,12 @@ for path in sorted(Path('.').glob('*.html')):
     s=re.sub('<!-- rm -->.*?<!-- /rm -->','',s,flags=re.S)
     def mark(x): return '<!-- rm -->'+x+'<!-- /rm -->'
     if path.stem=='identidad': s=s.replace('</main>',mark(block)+'</main>')
+    icons = ('<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">'
+             '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">'
+             '<link rel="icon" type="image/svg+xml" sizes="any" href="/kit/favicon.svg">'
+             '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">')
+    s=re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>', '', s)
+    s=s.replace('</head>',icons+'</head>')
     url=re.search('rel="canonical" href="([^"]+)',s)[1]
     if path.stem!='404': urls.append(url)
     org={'@type':'Organization','@id':base+'#studio','name':'Raro Material','url':base,'logo':base+'kit/avatar.png'}

@@ -61,3 +61,6 @@ uso-de-marca.html
 when-the-lights-die.html
 _headers
 404.html
+favicon.ico
+favicon-32.png
+apple-touch-icon.png

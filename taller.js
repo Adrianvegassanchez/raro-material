@@ -20,7 +20,7 @@ views.forEach((b,index) => b.onclick = () => {
 const details = {
   fierro:{
     note:[
-      'De lejos, la camioneta parece una mudanza mal hecha. De cerca, es tu marcador. Cada aparato que recoges se queda a la vista, encima de los demás.',
+      'De lejos, la camioneta más icónica de la CDMX. De cerca, tu marcador. Cada aparato que recoges se queda a la vista, encima de los demás.',
       'En una esquina puedes ir por otros 120 kilos o tomar el carril que te permite amarrar la carga. Con la caja vacía es fácil elegir. Con un ropero haciendo equilibrios encima de dos lavadoras, ya te lo piensas.',
       'Al final de la ruta te enseñamos el segundo exacto en que se cayó parte de la pila. Si al leerlo piensas «ahí tenía que haber girado», ya tienes un plan para la siguiente vuelta.'
     ]

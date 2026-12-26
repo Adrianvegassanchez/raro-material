@@ -18,7 +18,7 @@ docs={
 'propiedad-intelectual':('Propiedad intelectual',[
 ('obras','Qué protegemos','Las creaciones originales de Raro Material están protegidas por la legislación aplicable en materia de propiedad intelectual e industrial en la medida en que cumplan sus requisitos.</p><p>Esto incluye código fuente propio, diseño web, textos, publicaciones de Las Tantas y documentación creativa. También la identidad visual, logotipos, isotipos, ilustraciones, fotografías, carteles, animaciones, música, efectos sonoros, videojuegos, prototipos, personajes, recursos gráficos y material audiovisual.'),
 ('permisos','Qué puedes hacer',f'Salvo autorización expresa, licencia específica o supuesto permitido por ley, quedan reservados los derechos de reproducción, distribución, comunicación pública y transformación. El acceso público por sí solo no concede derechos de explotación comercial. Conservamos los permisos previos y los usos previstos por GitHub en su plataforma. Para cobertura editorial consulta {press} y {brand}.'),
-('terceros','Otras manos',f'Cada titular conserva sus derechos. Archivo, Alfa Slab One e IBM Plex Mono mantienen sus <a href="https://github.com/Adrianvegassanchez/raro-material/blob/main/THIRD-PARTY-NOTICES.md">licencias de terceros</a>. En las piezas creadas con herramientas de inteligencia artificial, la protección depende de la aportación humana, la ley y las condiciones aplicables. No presumimos exclusividad sobre resultados automáticos. {contact}.')]),
+('terceros','Otras manos',f'Cada titular conserva sus derechos. Las fuentes <a href="/fuentes/OFL-archivo.txt">Archivo</a>, <a href="/fuentes/OFL-alfa.txt">Alfa Slab One</a> e <a href="/fuentes/OFL-plex.txt">IBM Plex Mono</a> conservan sus licencias. En las piezas creadas con herramientas de inteligencia artificial, la protección depende de la aportación humana, la ley y las condiciones aplicables. No presumimos exclusividad sobre resultados automáticos. {contact}.')]),
 'uso-de-marca':('Uso de marca',[
 ('editorial','Para contar lo que hacemos',f'Puedes identificar a Raro Material y sus juegos en noticias, reseñas, críticas, artículos informativos, publicaciones sobre nuestros juegos y directorios de desarrolladores. Difunde los recursos oficiales según las condiciones de {press}.'),
 ('permiso','Antes de imprimir camisetas',f'Solicita autorización previa para fabricar merchandising, hacer campañas publicitarias ajenas, aplicar la identidad a productos comerciales o como identidad corporativa de terceros, adaptar el símbolo con fines comerciales, realizar asociaciones promocionales, revender o redistribuir comercialmente los recursos. No sugieras colaboraciones, patrocinios ni representación oficial sin acuerdo. Se respetan las excepciones legales y los usos legítimos. {contact}.'),
@@ -70,13 +70,13 @@ for path in sorted(Path('.').glob('*.html')):
     def mark(x): return '<!-- rm -->'+x+'<!-- /rm -->'
     if path.stem=='identidad': s=s.replace('</main>',mark(block)+'</main>')
     url=re.search('rel="canonical" href="([^"]+)',s)[1]
-    urls.append(url)
+    if path.stem!='404': urls.append(url)
     org={'@type':'Organization','@id':base+'#studio','name':'Raro Material','url':base,'logo':base+'kit/avatar.png'}
     graph=[org,{'@type':'WebPage','url':url,'publisher':{'@id':org['@id']}}]
     if path.stem in ['timbo','fierro-viejo','when-the-lights-die']:
         graph.append({'@type':'VideoGame','name':re.search('<title>(.*?) ·',s)[1],'url':url,'author':{'@id':org['@id']}})
-    for name in re.findall('data-note="[^"]+".*?<strong>(.*?)</strong>',s):
-        graph.append({'@type':'BlogPosting','headline':html.unescape(name),'author':{'@id':org['@id']},'url':base+'#las-tantas'})
+    for key,name in re.findall('data-note="([^"]+)".*?<strong>(.*?)</strong>',s):
+        graph.append({'@type':'BlogPosting','headline':html.unescape(name),'author':{'@id':org['@id']},'url':base+'#nota-'+key})
     meta=''.join(f'<meta name="{k}" content="Raro Material">' for k in ['author','publisher','copyright'])
     meta+='<link rel="stylesheet" href="/legal.css"><script defer src="/legal.js"></script><script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<',r'\u003c')+'</script>'
     path.write_text(s.replace('</head>',mark(meta)+'</head>').replace('</footer>','</footer>'+mark(foot)))

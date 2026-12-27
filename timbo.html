@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" id="inicio">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,10 +7,11 @@
 <meta name="description" content="¿Qué ocurrió primero? Pon en orden canciones, películas y momentos de la historia. Pasa la bomba entre amigos en Mecha corta o supera tu marca a solas en Minuto relámpago.">
 <meta name="theme-color" content="#F9EA44">
 
-<link rel="stylesheet" href="estilo.css">
-<link rel="stylesheet" href="juegos.css">
-<script defer src="menu.js"></script>
+<link rel="stylesheet" href="ficha.css">
+<link rel="stylesheet" href="timbo.css">
+<script defer src="ficha.js"></script>
 <script defer src="galeria.js"></script>
+<script defer src="timbo.js"></script>
 <link rel="canonical" href="https://raromaterial.pages.dev/timbo">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raro Material">
@@ -21,102 +22,167 @@
 <meta property="og:image:alt" content="Cartel de TIMBO!">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/svg+xml" sizes="any" href="/kit/favicon.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><!-- rm --><meta name="author" content="Raro Material"><meta name="publisher" content="Raro Material"><meta name="copyright" content="Raro Material"><link rel="stylesheet" href="/legal.css"><script defer src="/legal.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://raromaterial.pages.dev/#studio", "name": "Raro Material", "url": "https://raromaterial.pages.dev/", "logo": "https://raromaterial.pages.dev/kit/avatar.png"}, {"@type": "WebPage", "url": "https://raromaterial.pages.dev/timbo", "publisher": {"@id": "https://raromaterial.pages.dev/#studio"}}, {"@type": "VideoGame", "name": "TIMBO!", "url": "https://raromaterial.pages.dev/timbo", "author": {"@id": "https://raromaterial.pages.dev/#studio"}}]}</script><!-- /rm --></head>
-<body id="inicio">
-<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
-<symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" d="M17 1h6v12l9-9 4 5-10 8h14v6H26l10 9-5 4-8-10v14h-6V26L8 36l-4-4 10-9H0v-6h14L4 8l5-4 8 9Z"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
-<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8"/></symbol>
-<symbol id="up" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
-<symbol id="cross" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4l16 16"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></symbol>
-<symbol id="list" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
-<symbol id="moon" viewBox="0 0 100 80"><path fill="#DB504A" d="M47 22 50 0 54 22M30 26 18 7 36 23M65 23 82 7 70 27M14 35 0 25 21 31M81 31 100 25 86 36"/><path fill="currentColor" fill-rule="evenodd" d="M1 48Q50 -1 99 48Q50 98 1 48M12 48Q50 14 88 48Q50 82 12 48M26 65L19 77 32 68M47 71L50 80 54 71M68 68L81 77 74 65"/><path fill="currentColor" d="M57 32A17 17 0 1 0 67 51Q46 54 57 32"/></symbol>
-</svg>
-<a class="skip" href="#diseno">Saltar al diseño</a>
-<div class="mast"><header class="wrap top">
-<a href="index.html#inicio" class="logo"><img src="kit/firma-reducida.svg" alt="Raro Material · Inicio"></a>
-<nav id="menu" aria-label="Navegación principal">
-<a href="index.html#inicio">Inicio</a>
-<a href="index.html#juegos" aria-current="location">Juegos</a>
-<a href="index.html#estudio">El estudio</a>
-<a href="index.html#las-tantas">Las Tantas<svg class="icon"><use href="#moon"/></svg></a>
-</nav>
-<a href="identidad.html" class="press">Identidad <svg class="icon"><use href="#up"/></svg></a>
-<button id="toggle" aria-expanded="false" aria-label="Menú" aria-controls="menu"><svg class="icon"><use href="#list"/></svg></button>
-</header></div>
-<main class="wrap">
-  <nav class="crumb" aria-label="Catálogo">
-    <a href="index.html#juegos"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg> Todos los juegos</a>
-    <a href="fierro-viejo.html">Siguiente juego <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-  </nav>
-  <article>
-    <header class="opening">
-      <div class="summary">
-        <p class="label kicker">Trivia cronológica · Alpha</p>
-        <h1>TIMBO!</h1>
-        <p class="intro">¿Qué ocurrió primero? Pon en orden canciones, películas y momentos de la historia. Pasa la bomba entre amigos en Mecha corta o supera tu marca a solas en Minuto relámpago.</p>
-        <ul class="facts"><li>1–8 personas</li><li>1 dispositivo</li><li>2 modos</li></ul>
-        <div class="game-links">
-          <a class="cta" href="https://timboapp.pages.dev/">Jugar a TIMBO! ↗</a>
-          <a href="#diseno" class="inline">Ver diseño <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+<body class="timbo">
+<a class="skip" href="#prueba">Saltar a la prueba</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="spark" viewBox="0 0 52 52"><path d="M25 1 31 19 51 24 33 31 27 51 20 33 1 27 19 20Z"/></symbol>
+    <symbol id="pen" viewBox="0 0 110 75"><path d="M5 10c17 25 61 34 62 8C68-3 37 3 49 29c9 20 34 25 54 26M86 39l18 16-21 13"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="firma"><img src="kit/negativo-reducido.svg" alt="Raro Material · Inicio"></a>
+      <nav aria-label="En esta ficha"><a href="#prueba">Prueba una carta</a><a href="#diseno">Dentro de TIMBO!</a><a href="index.html#nota-timbo">Las Tantas</a></nav>
+      <a href="index.html#juegos"><i data-i="grid"></i>Todos los juegos</a>
+    </div>
+  </header>
+<main>
+    <section class="stage" aria-labelledby="nombre">
+      <div class="wrap scene">
+        <div class="intro">
+          <p class="k label">Trivia cronológica · Alpha</p>
+          <h1 class="game-logo" id="nombre" aria-label="TIMBO!"><span>T</span>IMBO<i>!</i></h1>
+          <p class="lead">Ordena la historia y pasa la bomba.</p>
+          <p class="deck">¿Qué fue primero? Coloca la carta en su sitio y pásale el móvil a alguien que te caiga bien. O que te caía bien.</p>
+          <div class="actions">
+            <a class="btn" href="https://timboapp.pages.dev/"><i data-i="play"></i>Jugar a TIMBO!</a>
+            <a class="more" href="#prueba">Prueba una carta <i data-i="down"></i></a>
+          </div>
+          <ul class="facts"><li><i data-i="users"></i>1–8 personas</li><li><i data-i="mobile"></i>Un móvil</li></ul>
+        </div>
+        <div class="duet" role="group" aria-label="Dos modos de juego">
+          <a class="character group" href="#grupo">
+            <div class="callout">
+              <small>Con amigos · 2–8</small>
+              <strong>Mecha corta</strong>
+              <span>Acierta y pasa la bomba.</span>
+              <svg aria-hidden="true"><use href="#pen"/></svg>
+            </div>
+            <img src="arte/timbo/bienvenida.webp" alt="La Bomba señala a Chispa mientras corre.">
+          </a>
+          <a class="character single" href="#solo">
+            <div class="callout">
+              <small>A solas · 60 s</small>
+              <strong>Minuto relámpago</strong>
+              <span>Bate tu récord en un minuto.</span>
+              <svg aria-hidden="true"><use href="#pen"/></svg>
+            </div>
+            <img src="arte/timbo/sprint.webp" alt="Chispa Sprint guiña un ojo y estira el puño hacia la Bomba.">
+          </a>
+          <svg class="impact" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M39 35 6 18 16 7ZM49 29 40 1 54 0ZM60 32 68 4 79 9ZM40 67 34 95 22 89ZM53 71 63 98 48 100ZM63 65 93 81 83 92Z"/>
+          </svg>
+          <svg class="star s1" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="star s2" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="star s3" aria-hidden="true"><use href="#spark"/></svg>
         </div>
       </div>
-      <img class="poster" src="arte/timbo.png" width="1536" height="1024" alt="Cartel de TIMBO!">
-    </header>
-    <div class="controls"><h2>Cómo jugar</h2><p>Arrastra la carta hasta su lugar en la línea del tiempo, toca el hueco o pulsa 1, 2 o 3. Al soltar la carta descubrirás el año.</p></div>
-    <section id="diseno" aria-labelledby="design-heading">
-      <div class="section-head"><h2 id="design-heading"><svg class="star" aria-hidden="true"><use href="#star"/></svg>Notas de diseño</h2></div>
-      <div class="features">
-        <section class="feature">
-          <div class="copy">
-            <h3><span class="label">01</span> Una fecha entre dos recuerdos</h3>
-            <p>¿El disco de Sabina salió antes o después del estreno de Brave? Dos referencias a la vista te permiten deducir el orden aunque no recuerdes el año. En la mesa suele haber alguien dispuesto a discutirlo.</p>
+    </section>
+    <div class="strip" role="group" aria-label="Temas de juego. Cine, música, historia y MIX!"><div class="belt" aria-hidden="true"></div></div>
+    <section id="prueba" aria-labelledby="titulo-prueba">
+      <div class="desk">
+        <div class="wrap table">
+          <div class="how">
+            <p class="k label">Cómo jugar</p>
+            <h2 id="titulo-prueba">¿Dónde va <em>esta carta?<svg viewBox="0 0 442 23" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M1 21Q117 -6 385 4L441 9 414 13Q232 4 18 23Z"/></svg></em></h2>
+            <p class="instructions" id="rule">Arrastra la carta amarilla o toca un hueco. Tómate tu tiempo. Aún no hemos encendido la mecha.</p>
           </div>
-          <button type="button" class="shot" aria-label="Ampliar captura 1. Una fecha entre dos recuerdos" aria-haspopup="dialog">
-            <img src="arte/partidas/orden.png" width="390" height="844" alt="La carta de Joaquín Sabina se arrastra al hueco entre 1931 y 2012.">
-            <span aria-hidden="true">+</span>
-          </button>
-        </section>
-        <section class="feature">
-          <div class="copy">
-            <h3><span class="label">02</span> La mecha sigue corriendo</h3>
-            <p>De dos a ocho personas comparten un teléfono. Un reloj limita tu respuesta y otro marca cuándo explotará la bomba. Si aciertas, puedes pasársela a un rival. Esos dos segundos de entrega cuentan.</p>
+          <div class="arrange">
+            <svg class="curl" viewBox="0 0 176 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22C20 66 83 92 94 52C101 19 52 11 65 54Q84 106 164 17M132 20L166 13 157 45"/></svg>
+            <img class="think" alt="" src="arte/timbo/pensando.webp">
+            <div class="pack">
+              <div class="shade"></div><div class="shade cyan"></div>
+              <div id="active" aria-describedby="rule">
+                <div class="ticket-head k"><span id="category">Cine</span><span id="serial">01 / 03</span></div>
+                <h3 id="cardTitle">Pixar estrena<br>Toy Story</h3>
+                <div class="grip" aria-hidden="true"></div>
+              </div>
+            </div>
           </div>
-          <button type="button" class="shot" aria-label="Ampliar captura 2. La mecha sigue corriendo" aria-haspopup="dialog">
-            <img src="arte/partidas/mecha.png" width="390" height="844" alt="Mecha corta muestra los dos relojes durante el turno de Leo.">
-            <span aria-hidden="true">+</span>
-          </button>
-        </section>
-        <section class="feature">
-          <div class="copy">
-            <h3><span class="label">03</span> Una revancha de un minuto</h3>
-            <p>A solas, cada carta bien colocada suma un punto y cada fallo te quita tres segundos. Chispa Sprint celebra las rachas. El reloj pasa a amarillo cuando quedan diez segundos y a coral en los últimos cinco.</p>
+        </div>
+      </div>
+      <div class="tray">
+        <div class="wrap">
+          <div class="prompt">
+            <p class="k"><span class="marker"></span><span id="cue">Elige un hueco</span></p>
+            <span class="keys">O pulsa <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span>
+            <button id="next" hidden>Otra carta <i data-i="arrow"></i></button>
           </div>
-          <button type="button" class="shot" aria-label="Ampliar captura 3. Una revancha de un minuto" aria-haspopup="dialog">
-            <img src="arte/partidas/racha.png" width="390" height="844" alt="Una tercera carta bien colocada amplía la racha en Minuto relámpago.">
-            <span aria-hidden="true">+</span>
-          </button>
-        </section>
+          <div class="lane">
+            <button aria-describedby="cardTitle" class="slot"><i data-i="plus"></i><span>Antes</span></button>
+            <div class="anchor"><b>1994</b><span>El rey león</span></div>
+            <button aria-describedby="cardTitle" class="slot"><i data-i="plus"></i><span>Entre</span></button>
+            <div class="anchor"><b>1997</b><span>Titanic</span></div>
+            <button aria-describedby="cardTitle" class="slot"><i data-i="plus"></i><span>Después</span></button>
+          </div>
+          <p class="sr" id="announcement" role="status"></p>
+        </div>
       </div>
     </section>
-  </article>
+    <section class="wrap feature" id="diseno" aria-labelledby="notas">
+      <div class="stories">
+        <p class="k label">Notas de diseño</p>
+        <h2 id="notas">Dentro de TIMBO!</h2>
+        <details id="grupo" name="notas" open>
+          <summary><span>01</span>Un móvil entre amigos<i data-i="plus"></i></summary>
+          <p>Junta a tus amigos y pon un móvil en medio de la mesa. Cada quien elige una ficha y la primera bomba se sortea. ¿A quién se la pasas cuando aciertes? Nosotros, a quien lleva tres turnos diciendo «esa me la sabía».</p>
+          <figure>
+            <div class="phones">
+              <div class="pair">
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. La mesa de Mecha corta con las fichas de Luna, Nico, Vera y Leo."><img width="1170" height="2613" loading="lazy" src="arte/timbo/04-mesa.png" alt="La mesa de Mecha corta con las fichas de Luna, Nico, Vera y Leo."><span class="circle"><i data-i="expand"></i></span></button>
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. Luna arrastra la carta de Iron Maiden hacia un hueco de la línea del tiempo."><img width="1170" height="2532" loading="lazy" src="arte/timbo/10-arrastre.png" alt="Luna arrastra la carta de Iron Maiden hacia un hueco de la línea del tiempo."><span class="circle"><i data-i="expand"></i></span></button>
+              </div>
+              <img class="mascot" src="arte/timbo/bienvenida.webp" alt="">
+            </div>
+            <figcaption class="k">01 / La mesa y el primer turno</figcaption>
+          </figure>
+        </details>
+        <details id="pase" name="notas">
+          <summary><span>02</span>El pase también cuenta<i data-i="plus"></i></summary>
+          <p>En Mecha corta juegan de dos a ocho personas. Acierta y pasa el teléfono. Si fallas, te quedas con él. La mecha sigue corriendo mientras el móvil cambia de manos. Esos dos segundos también son parte del juego.</p>
+          <figure>
+            <div class="phones">
+              <div class="pair">
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. Luna puede pasarle la bomba a Nico, Vera o Leo. Quedan 21 segundos."><img width="1170" height="2532" loading="lazy" src="arte/timbo/13-elegir-rival.png" alt="Luna puede pasarle la bomba a Nico, Vera o Leo. Quedan 21 segundos."><span class="circle"><i data-i="expand"></i></span></button>
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. La Bomba indica que Nico recibe el móvil mientras corre el reloj."><img width="1170" height="2532" loading="lazy" src="arte/timbo/14-pase.png" alt="La Bomba indica que Nico recibe el móvil mientras corre el reloj."><span class="circle"><i data-i="expand"></i></span></button>
+              </div>
+              <img class="mascot" src="arte/timbo/explosion.webp" alt="">
+            </div>
+            <figcaption class="k">02 / Elegir a quién y pasar el móvil</figcaption>
+          </figure>
+        </details>
+        <details id="solo" name="notas">
+          <summary><span>03</span>Un minuto a solas<i data-i="plus"></i></summary>
+          <p>En Minuto relámpago tienes 60 segundos para colocar cartas. Cada fallo resta tres. A los diez segundos del final, el reloj se vuelve amarillo. A los cinco, coral. Así puedes seguir leyendo la carta y ver de reojo qué tan mal van las cosas.</p>
+          <figure>
+            <div class="phones">
+              <div class="pair">
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. El marcador de Minuto relámpago celebra tres aciertos consecutivos."><img width="1170" height="2532" loading="lazy" src="arte/timbo/06-racha-tres.png" alt="El marcador de Minuto relámpago celebra tres aciertos consecutivos."><span class="circle"><i data-i="expand"></i></span></button>
+                <button class="shot" aria-haspopup="dialog" aria-label="Ampliar captura. El reloj se vuelve coral cuando quedan cinco segundos."><img width="1170" height="2532" loading="lazy" src="arte/timbo/09-urgencia.png" alt="El reloj se vuelve coral cuando quedan cinco segundos."><span class="circle"><i data-i="expand"></i></span></button>
+              </div>
+              <img class="mascot" src="arte/timbo/record.webp" alt="">
+            </div>
+            <figcaption class="k">03 / La racha y los últimos cinco segundos</figcaption>
+          </figure>
+        </details>
+        <a class="btn" href="https://timboapp.pages.dev/">Jugar a TIMBO! <i data-i="out"></i></a>
+      </div>
+    </section>
 </main>
-<aside class="diary entry"><div class="wrap">
-  <a href="index.html#nota-timbo"><span class="label"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg> Las Tantas · Diario de desarrollo</span>
-  <strong>El problema de saberse la respuesta</strong><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div></aside>
-<footer class="wrap"><a href="index.html" class="logo"><img src="kit/firma-reducida.svg" alt="Raro Material · Inicio"></a><a href="identidad.html">Identidad</a><a href="#inicio">Volver arriba <svg class="icon"><use href="#down"/></svg></a></footer><!-- rm --><div class="rights"><div class="wrap">
+<footer>
+ <a class="journal" href="index.html#nota-timbo">
+  <div class="wrap"><div><div class="by"><img src="kit/desvelo.svg" alt=""><img src="kit/las-tantas.svg" alt="Las Tantas"></div><span class="k">Diario de desarrollo · 01</span></div>
+    <h2>El problema de saberse la respuesta</h2><i data-i="arrow"></i></div>
+ </a>
+ <div class="wrap foot"><a class="firma" href="index.html"><img src="kit/firma-reducida.svg" alt="Raro Material · Inicio"></a><nav aria-label="Pie de página"><a href="index.html#juegos">Otros juegos</a><a href="identidad.html">Identidad</a><a href="#inicio">Volver arriba <i data-i="up"></i></a></nav></div>
+</footer><!-- rm --><div class="rights"><div class="wrap">
 <p>© <span data-year>2026</span> Raro Material. Todos los derechos reservados.</p>
 <p>El nombre Raro Material, su identidad visual y sus contenidos pertenecen a sus respectivos titulares. Consulta las condiciones de uso y reproducción.</p>
 <nav aria-label="Información legal"><a href="/aviso-legal">Aviso legal</a><a href="/propiedad-intelectual">Propiedad intelectual</a><a href="/uso-de-marca">Uso de marca</a><a href="/identidad#prensa">Material de prensa</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/aviso-legal#contacto">Contacto</a></nav>
 </div></div><!-- /rm -->
-<dialog class="viewer" aria-label="Capturas de TIMBO!">
-  <button class="close" aria-label="Cerrar"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
-  <img id="zoom" alt="">
-  <div class="paging">
-    <button aria-label="Anterior"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-    <span class="label" aria-live="polite"></span>
-    <button aria-label="Siguiente"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-  </div>
+<dialog class="viewer dialog" aria-label="Capturas de TIMBO!">
+ <button class="close">Cerrar ×</button>
+ <img id="zoom" alt="">
+ <div class="paging"><button aria-label="Anterior"><i data-i="arrow"></i></button><span class="k" aria-live="polite"></span><button aria-label="Siguiente"><i data-i="arrow"></i></button></div>
 </dialog>
-</body></html>
+</body>
+</html>

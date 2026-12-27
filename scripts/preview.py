@@ -9,7 +9,13 @@ class Preview(SimpleHTTPRequestHandler):
     def end_headers(self):
         for line in headers:
             if not line.startswith(' '): break
-            self.send_header(*line.strip().split(': ',1))
+            key,value=line.strip().split(': ',1)
+            # La vista previa se sirve solo por HTTP en la interfaz de bucle local.
+            # WebKit intentaría cargar sus propios enlaces y recursos por HTTPS.
+            if key.lower()=='content-security-policy':
+                value='; '.join(d.strip() for d in value.split(';')
+                                if d.strip()!='upgrade-insecure-requests')
+            self.send_header(key,value)
         super().end_headers()
     def send_head(self):
         route=urlsplit(self.path).path

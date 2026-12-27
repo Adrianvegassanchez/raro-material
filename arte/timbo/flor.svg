@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" stroke="var(--tinta,#131936)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+ <g data-layer="cuerpo" fill="var(--cuerpo,#ffda3d)"><path d="M19 11Q32 -6 44 11Q65 7 57 29Q70 46 49 48Q40 69 27 55Q6 64 8 44Q-5 30 9 23Q5 10 19 11Z"/></g>
+ <g transform="translate(0 0)" fill="var(--tinta,#131936)">
+ <g data-layer="ojos"><ellipse cx="25" cy="28" rx="1.6" ry="3.5"/><ellipse cx="39" cy="28" rx="1.6" ry="3.5"/></g>
+ <g data-layer="cejas" fill="none"><path d="M21 21q4-6 8-2"/></g>
+ <g data-layer="boca" fill="none"><path d="M29 40a3 4 0 1 0 6 0a3 4 0 1 0-6 0"/></g>
+ <g data-layer="detalle" stroke="var(--detalle,#fff6dd)" stroke-width="2.4"><path d="M17 34l2 -1M45 33l2 1"/></g>
+ </g>
+</svg>

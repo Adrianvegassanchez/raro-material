@@ -12,6 +12,15 @@ arte/partidas/racha.png
 arte/partidas/reforma.png
 arte/partidas/sala.png
 arte/partidas/tianguis.png
+arte/portadas/fierro-1200.webp
+arte/portadas/fierro-480.webp
+arte/portadas/fierro-960.webp
+arte/portadas/timbo-1200.webp
+arte/portadas/timbo-480.webp
+arte/portadas/timbo-960.webp
+arte/portadas/vigilia-1200.webp
+arte/portadas/vigilia-480.webp
+arte/portadas/vigilia-960.webp
 arte/timbo.png
 arte/vigilia.png
 aviso-legal.html

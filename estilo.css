@@ -183,3 +183,5 @@ body:has(dialog[open]){overflow:hidden}
 #detail .inline{margin-left:0}
 @media(max-width:640px){.diary .section-head{gap:10px}.diary button .label{font-size:11px}}
 .diary h2#diary-title img{width:5.25em}
+
+.cover picture{display:block;color:var(--paper)}

@@ -1,3 +1,15 @@
+// Si la conexión se interrumpe, la miniatura ya está en la página.
+for (const img of document.querySelectorAll('.cover img[data-reserva]')) {
+  const recover = () => {
+    img.removeEventListener('error', recover);
+    // Evita que WebKit pida el PNG original al retirar la fuente WebP.
+    img.src = img.dataset.reserva;
+    img.closest('picture').querySelector('source')?.remove();
+    img.removeAttribute('data-reserva');
+  };
+  img.addEventListener('error', recover, {once:true});
+  if (img.complete && !img.naturalWidth) recover();
+}
 const $ = selector => document.querySelector(selector);
 const links = [...document.querySelectorAll('#menu a')];
 function locationMarker() {

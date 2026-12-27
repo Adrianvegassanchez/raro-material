@@ -48,11 +48,12 @@ function showNote(id) {
   const journal = $('[data-note="'+id+'"]');
   const title = journal.querySelector('strong').textContent;
   const meta = 'Las Tantas · '+journal.querySelector('span').textContent;
-  const play=document.createElement(id==='timbo'?'a':'span');
-  if(id==='timbo'){
-    play.href='https://timboapp.pages.dev/';
+  const url={timbo:'https://timboapp.pages.dev/',vigilia:'https://when-the-lights-die.pages.dev/'}[id];
+  const play=document.createElement(url?'a':'span');
+  if(url){
+    play.href=url;
     play.className='cta';
-    play.textContent='Jugar a TIMBO! ↗';
+    play.textContent='Jugar a '+card.querySelector('.cover img').alt+' ↗';
     play.target='_blank';
     play.rel='noopener';
   } else {

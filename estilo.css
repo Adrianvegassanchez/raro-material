@@ -67,6 +67,9 @@ h3{font:400 clamp(20px,1.85vw,29px)/1.2 Alfa,Georgia,serif;letter-spacing:-.03em
 .cover{border:var(--rule);border-radius:5px;overflow:hidden;background:var(--ink);box-shadow:3px 4px var(--ink);transition:transform .24s,box-shadow .24s}
 .cover:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:4px 8px var(--ink)}
 .cover img{aspect-ratio:3/2;object-fit:cover}
+.cover.developing{position:relative;container-type:inline-size}
+.developing img{filter:blur(4px) brightness(.74);transform:scale(1.06)}
+.developing span{position:absolute;inset:0;margin:auto;width:fit-content;height:fit-content;max-width:90%;padding:.55em .9em;background:var(--yellow);color:var(--ink);border:2px solid;box-shadow:3px 3px var(--ink);font:600 clamp(10px,4.4cqw,17px)/1.2 Plex,monospace;text-transform:uppercase;letter-spacing:.04em;text-align:center;transform:rotate(-4deg)}
 .info{padding:25px 0 22px;flex:auto}
 .info .label{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:12px;margin-bottom:12px}
 .info .label span{display:flex;align-items:center;gap:7px}
